@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Form</title>
+    <link rel="Stylesheet" href="../file/fom.css">
+</head>
+<body>
+    <div>
+    <h1> Schedule Your Holiday on paradise Island </h1>
+    <form action="../file/success.html" method="post">
+       <section>
+        <fieldset>
+        <!-- Personal Infornamtion -->
+         <legend><b>Personal Information</b></legend>
+         <br/>
+         
+        <!-- full name -->
+        <label for="Full Name">Full Name:</label>
+        <input 
+        type="text" 
+        id="Full Name"
+        name="Full Name"
+        required
+        />
+        <br/><br/>
+        
+        <!-- email -->
+        <label for="Email">Email:</label>
+        <input 
+        type="email"
+        id="Email"
+        name="Email"
+        placeholder="abc@gmail.com"
+        required  
+        />
+         <br/><br/>
+
+        <!-- Phone number -->
+         <label for="Phone Number">Phone Number</label>
+         <input
+         type="number"
+         id="Phone Number"
+         placeholder="+91-9027385663"
+         required
+         />
+         <br/><br/>
+
+         <!-- Date of Birth -->
+          <label for="DOB">Date of Birth:</label>
+          <input
+          type="date"
+          id="DOB"
+          required
+          />
+          </fieldset>
+        <br/><br/>
+</section>
+<section>
+        <fieldset>
+        <!--Trip Details  -->
+        <legend><b>Trip Details</b></legend>
+        <br/>
+        
+        <!-- Arrival Date -->
+         <label for="AD">Arrival Date:</label>
+         <input
+         type="datetime-local"
+         id="AD"
+         name="Arrival"
+         required
+         />
+         <br/><br/>
+
+         <!-- Departure Date -->
+          <label for="DD">Departure Date</label>
+          <input
+          type="datetime-local"
+          id="DD"
+          name="Departure"
+          required
+          />
+          <br/><br/>
+
+        <!-- Number of Travelers -->
+        <label for="no">Number of Travelers</label>
+        <input
+        type="number"
+        id="no"
+        name="Travelers"
+        required
+        />
+        <br/><br/>
+
+        <!-- Accommodation preference  -->
+        <label for="pref">Accommodation Preference</label> 
+        <select id="pref" name="Accommodation" >
+            <optgroup label="Hotel">
+                <option value="3-star">3-star</option>
+                <option value="4-star">4-star</option>
+                <option value="5-star">5-star</option>
+            </optgroup>
+
+            <option value="option 2"> Resort </option>
+            <option value="option 3"> Guest House</option>
+            <option value="option 4"> Villa</option>
+
+        </select>
+        <br/><br/>
+        <!-- Preferred Activities -->
+        <label> Preferred Activities:</label> <br/><br/>
+        <input 
+        type="checkbox" 
+        id="snor" 
+        name="Activity"
+        value="Snorkelling"
+        />
+        <label for="snor">Snorkelling</label><br/>
+        <input 
+        type="checkbox" 
+        id="Hiking" 
+        name="Activity"
+        value="Hiking"
+        />
+        <label for="Hiking">Hiking</label><br/>
+        <input 
+        type="checkbox" 
+        id="spa" 
+        name="Activity"
+        value="Spa"
+        />
+        <label for="spa">Spa</label><br/>
+        <!-- Baby on board -->
+        <label> Baby on Board</label><br/><br/>
+         <input
+         type="radio"
+         name="On Board"
+         value="Yes"
+         />
+         <label>Yes</label><br/>
+
+         <input
+         type="radio"
+         name="On Board"
+         value="No"
+         />
+         <label>No</label><br/><br/>
+        
+         <!-- Spacial Request -->
+          <label>Special Request</label><br/>
+          <textarea cols="80" rows="7">
+            
+          </textarea>
+          </fieldset>
+          <br/><br/>
+        <!-- Submit button -->
+         <!--  <input
+         type="submit"
+         /> -->
+       
+
+         <!-- reset button -->
+          <!-- <input
+          type="reset"
+          /> -->
+
+          <!-- Button tag -->
+           <button type="submit">Submit your form</button>
+           <button type="reset">Reset</button>
+        
+           <hr/>
+           <br/>
+           </section>
+    </form>
+    </div>
+</body>
+</html>

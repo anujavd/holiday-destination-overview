@@ -1,0 +1,48 @@
+
+div
+{
+    background-color:rgb(211, 208, 208);
+}
+
+h2
+{
+    color:maroon;
+    text-transform:uppercase;
+    text-shadow: 2px 2px 2px palevioletred;
+
+}
+
+p
+{
+    color:midnightblue; 
+    font-size: large;
+    text-transform: capitalize;
+    text-align:center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+li
+{
+    color:crimson; 
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+  /* class */
+.desc_res
+{
+    color: darkcyan;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+dd
+{
+    color: crimson;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+  /* id  */
+#top
+{
+    color: darkgreen;
+    font-size: 40px;
+    text-shadow: 2px 3px 2px palegreen;
+}
+

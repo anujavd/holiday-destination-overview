@@ -1,0 +1,35 @@
+div
+{
+    background-image: url(../jfg.jpg);
+    background-size:cover;
+    background-attachment: fixed;
+    height: 240vh;
+    width: 205vh;
+    
+}
+
+h1{ 
+    color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: xx-large;
+  
+}
+
+h2{
+    color:chartreuse;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p{
+    color: blanchedalmond;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+
+section{
+    color:ghostwhite;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a{
+    color:aqua;
+}

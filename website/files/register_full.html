@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="Stylesheet" href="../files/regi.css">
+</head>
+<body>
+     <a href="project02.html" id="top"> <img src="../files/multimedia/logo.svg"  width="200"/> </a>
+    <form>
+        <h1>Create an Account</h1>
+        <section>
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+            
+            <!-- full name -->
+             <label for="Fname">Full Name</label>
+             <input 
+             type="text"
+             name="Full Name"
+             id="Fname"
+             
+             required
+             />
+            <br/><br/>
+             <!-- Email -->
+              <label for="Email">Email</label>
+              <input
+              type="email"
+              name="email"
+              id="Email"
+              required
+              />
+                <br/><br/>
+              <!-- Username -->
+               <label for="Username">Username</label>
+               <input
+               type="text"
+               name="Username"
+               id="Username"
+               required
+               />
+                <br/><br/>
+               <!-- Password -->
+                <label for="Password">Password</label>
+                <input
+                type="password"
+                name="Password"
+                id="Password"
+                required
+                />
+                <br/><br/>
+                <!-- usertype -->
+                 <label for="ut">User Type</label>
+                 <select id="ut" name=" User Type" >
+                    <optgroup label="Select User-Type">
+                        <option value="option 1">12th Pass</option>
+                        <option value="option 1">UG</option>
+                        <option value="option 1">PG</option>
+                        <option value="option 1">Working</option>
+                    </optgroup>
+                </select>
+                    <br/><br/>
+                 
+                    <!-- Select course -->
+                 <label for="course"> Select Course</label>    
+                 <select id="course" name="course" >
+                    <option value="option 1">course 1 : C Programming</option>
+                    <option value="option 1">Course 2 : C++ Programming</option>
+                    <option value="option 1">Course 3 : Java Programming</option>
+                    <option value="option 1">Course 4 : Python Programming</option>
+                    <option value="option 1">Course 5 : Front-end</option>
+                    <option value="option 1">Course 6 : Back-End</option>
+                    <option value="option 1">Course 7 : Full stack</option>
+                    <optgroup label="Course Packages">
+                        <option value="option 1">Core Programming</option>
+                        <option value="option 1">Advance and Specialized Topics</option>
+                        <option value="option 1">Practical and Industry-Oriented</option>
+                        
+                    </optgroup>
+                 </select>
+                 <br/><br/>
+
+                 <!-- button -->
+                  <button type="submit">Register</button>
+        </fieldset>
+    </form>
+    </section>
+</body>
+</html>
